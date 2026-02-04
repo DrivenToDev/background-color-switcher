@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button id="pink">PINK</button>
+    <button id="purple">PURPLE</button>
+    <button id="yellow">YELLOW</button>
+    <button id="orange">ORANGE</button>
+    <script>
+      pink = document.getElementById("pink");
+      purple = document.getElementById("purple");
+      yellow = document.getElementById("yellow");
+      orange = document.getElementById("orange");
+      pink.onclick = function () {
+        document.body.style.backgroundColor = "pink";
+      };
+      purple.onclick = function () {
+        document.body.style.backgroundColor = "purple";
+      };
+      yellow.onclick = function () {
+        document.body.style.backgroundColor = "yellow";
+      };
+      orange.onclick = function () {
+        document.body.style.backgroundColor = "orange";
+      };
+    </script>
+  </body>
+</html>
